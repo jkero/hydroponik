@@ -43,16 +43,17 @@ On sème...
 
 - **1-2-6** Chicorée
 
-- **3-4-7-8** Bette-à-carde "Bright light"
+- **1-3-6-7** Bette-à-carde "Bright light"
 
-- **5-9-10** Kale frisé
+- **4-5-8-9-10** Kale frisé
 
 
-.. figure:: ./images/logospherik.png
-    :width: 100
-    :alt: debut saison 6 (à venir)
+.. figure:: ./images/saison_6_a_2_sem.jpg
+    :width: 600
+    :alt: debut saison 6 2 semaines et quelques.
 
-    Pas de photo, les semis sont à peine éclos !
+Il y a une tentative de faire plus d'un type de semis par pot. Un substrat (8) n'a donné aucun résultat, mais un kale à côté du pot (hahaha), j'ai mis 3 graines d'espelette dasn le trou, on verra.
+
 
 
 
