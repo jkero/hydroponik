@@ -54,8 +54,15 @@ On sème...
 
 Il y a une tentative de faire plus d'un type de semis par pot. Un substrat (8) n'a donné aucun résultat, mais un kale à côté du pot (hahaha), j'ai mis 3 graines d'espelette dasn le trou, on verra.
 
+Rien qu'à voir, le Kale va faire des malheurs, à finir à la machette en mars-avril.
 
 
+
+.. figure:: ./images/aptera_ph60.jpg
+    :width: 200
+    :alt: ph-metre
+
+Un nouvel instrument de Ph a été acquis (Aptera ph 60), l'autre m'a inquiété un peu.
 
 ------------------------------------------------
 

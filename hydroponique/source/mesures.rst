@@ -33,6 +33,13 @@ Des instruments plus précis sont en vente, mais ça peut beaucoup varier en qua
 
 Le modèle PH-80 arrive avec l'instruction de mouiller les senseurs de l'instrument dans une *solution tampon* (*storage solution*) 15 minutes avant l'utilisation. L'instrument vient aussi avec une solution d'étalonnage à Ph 7.0. L'instrument s'étalonne tout seul à 7.0 en mode *calibration*. Ça va prendre un peu de KCl pour se fabriquer cette solution [#f1]_.
 
+.. figure:: ./images/aptera_ph60.jpg
+    :width: 200
+    :alt: ph-metre
+
+Un nouvel instrument de Ph a été acquis (Aptera ph 60), l'autre m'a inquiété un peu. Celui-ci est plus ch... à calibrer, il est difficile à stabiliser.
+
+
 .. todo::
     Conserver les bases des lecteurs dans une solution neutre ou légèrement alcaline (KCl(3M)).
 
